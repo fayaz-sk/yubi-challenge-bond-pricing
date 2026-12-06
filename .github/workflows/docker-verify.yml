@@ -1,0 +1,13 @@
+name: docker-verify
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t yubi-bond-engine:1.0.0 .
+      - name: Run end to end
+        run: docker run --rm yubi-bond-engine:1.0.0
