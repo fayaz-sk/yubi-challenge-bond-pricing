@@ -2,7 +2,7 @@
 **Candidate Name:** Shaik Fayaz
 **Institution & Roll Identifier:** VIT-AP University | 23BCE9993
 **GitHub Repository Link:** https://github.com/fayaz-sk/yubi-challenge-bond-pricing
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** ae6e157481b296b4f1968b5a71d3747b6808f5b5
 
 ## 1. Problem Definition
 Price fixed-rate bonds deterministically and fast from market inputs (yield, clean price, or a zero curve) under real term-sheet conventions: day counts, coupon schedules, business-day rules, stubs. Outputs must be bit-reproducible, and must include risk and a price-elasticity view.
