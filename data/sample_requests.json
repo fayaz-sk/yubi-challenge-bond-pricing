@@ -1,0 +1,38 @@
+{
+  "curves": {
+    "INR_SOV": [[0.25, 0.0655], [1, 0.0668], [3, 0.0690], [5, 0.0705], [10, 0.0718], [30, 0.0730]]
+  },
+  "requests": [
+    {"id": "EXCEL-PRICE-PARITY", "settlement": "2008-02-15", "yield": 0.065,
+     "term_sheet": {"issue_date": "2007-11-15", "maturity_date": "2017-11-15", "coupon_rate": 0.0575,
+                    "frequency": 2, "day_count": "30/360"}},
+    {"id": "GSEC-7.26-2033", "settlement": "2026-12-04", "clean_price": 102.35,
+     "term_sheet": {"issue_date": "2023-02-06", "maturity_date": "2033-02-06", "coupon_rate": 0.0726,
+                    "frequency": 2, "day_count": "30/360", "holidays": ["2026-12-25"]}},
+    {"id": "CORP-QTR-ACT365", "settlement": "2026-12-04", "yield": 0.0925,
+     "term_sheet": {"issue_date": "2024-03-15", "maturity_date": "2029-03-15", "coupon_rate": 0.0910,
+                    "frequency": 4, "day_count": "ACT/365F"}},
+    {"id": "UST-ACTACT", "settlement": "2026-12-04", "yield": 0.0415,
+     "term_sheet": {"issue_date": "2024-05-15", "maturity_date": "2034-05-15", "coupon_rate": 0.04375,
+                    "frequency": 2, "day_count": "ACT/ACT ICMA"}},
+    {"id": "ZERO-COUPON-3Y", "settlement": "2026-12-04", "yield": 0.07,
+     "term_sheet": {"issue_date": "2026-06-01", "maturity_date": "2029-06-01", "coupon_rate": 0,
+                    "frequency": 2, "day_count": "ACT/365F"}},
+    {"id": "EOM-LEAP-FEB", "settlement": "2027-12-04", "yield": 0.06,
+     "term_sheet": {"issue_date": "2025-02-28", "maturity_date": "2030-02-28", "coupon_rate": 0.065,
+                    "frequency": 2, "day_count": "30E/360", "eom": true}},
+    {"id": "SHORT-FIRST-STUB", "settlement": "2026-12-04", "yield": 0.08,
+     "term_sheet": {"issue_date": "2026-10-10", "maturity_date": "2031-06-30", "coupon_rate": 0.08,
+                    "frequency": 2, "day_count": "ACT/ACT ISDA"}},
+    {"id": "LAST-PERIOD", "settlement": "2026-12-04", "yield": 0.07,
+     "term_sheet": {"issue_date": "2021-12-31", "maturity_date": "2027-03-31", "coupon_rate": 0.07,
+                    "frequency": 2, "day_count": "30/360"}},
+    {"id": "CURVE-ZSPREAD-45bp", "settlement": "2026-12-04", "curve": "INR_SOV", "z_spread": 0.0045,
+     "term_sheet": {"issue_date": "2024-01-10", "maturity_date": "2031-01-10", "coupon_rate": 0.0815,
+                    "frequency": 2, "day_count": "30/360"}},
+    {"id": "BAD-SETTLE-AFTER-MATURITY", "settlement": "2040-01-01", "yield": 0.07,
+     "term_sheet": {"issue_date": "2021-12-31", "maturity_date": "2027-03-31", "coupon_rate": 0.07}},
+    {"id": "BAD-FREQUENCY", "settlement": "2026-12-04", "yield": 0.07,
+     "term_sheet": {"issue_date": "2021-12-31", "maturity_date": "2027-03-31", "coupon_rate": 0.07, "frequency": 3}}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "cold_cache_yield_to_price": {
+    "per_sec": 2259,
+    "requests": 2000,
+    "seconds": 0.885
+  },
+  "determinism": {
+    "errors_in_yield_run": 0,
+    "identical": true,
+    "sha256_1w": "12e31d41573df3d7db618b04964ea99f3d44c2e3ba03c51772518836b1bdeede",
+    "sha256_nw": "12e31d41573df3d7db618b04964ea99f3d44c2e3ba03c51772518836b1bdeede"
+  },
+  "env": {
+    "cpus": 1,
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "seed": 7,
+    "workers_tested": 2
+  },
+  "latency_us_per_bond": {
+    "mean": 282.7,
+    "p50": 253.0,
+    "p95": 513.7,
+    "p99": 821.5
+  },
+  "price_to_yield_solver_1w": {
+    "errors": 51,
+    "per_sec": 966,
+    "requests": 20000,
+    "seconds": 20.711
+  },
+  "warm_yield_to_price_1w": {
+    "per_sec": 3791,
+    "requests": 20000,
+    "seconds": 5.276
+  },
+  "warm_yield_to_price_2w": {
+    "per_sec": 3496,
+    "seconds": 5.72,
+    "speedup_vs_1w": 0.92
+  },
+  "workload": {
+    "requests_per_mode": 20000,
+    "term_sheets": 2000
+  }
+}
