@@ -1,7 +1,7 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** Fayaz [FULL NAME]
-**Institution & Roll Identifier:** VIT-AP University | [ROLL NUMBER]
-**GitHub Repository Link:** [URL]
+**Candidate Name:** Shaik Fayaz
+**Institution & Roll Identifier:** VIT-AP University | 23BCE9993
+**GitHub Repository Link:** https://github.com/fayaz-sk/yubi-challenge-bond-pricing
 **Target Commit Hash:** [SHA]
 
 ## 1. Problem Definition
